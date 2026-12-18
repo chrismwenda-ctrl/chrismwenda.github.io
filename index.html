@@ -1,88 +1,209 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chrispus Mwenda | Cybersecurity Portfolio</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0b1220;
-      color: #f1f5f9;
-      line-height: 1.7;
-    }
-    header {
-      padding: 65px 20px;
-      text-align: center;
-      background: #14243b;
-    }
-    header h1 { font-size: 36px; margin-bottom: 8px; }
-    header p { color: #b8c7d9; }
-    main { max-width: 900px; margin: 35px auto; padding: 0 20px; }
-    .card {
-      background: #17263b;
-      border: 1px solid #30445e;
-      padding: 24px;
-      border-radius: 12px;
-      margin: 20px 0;
-    }
-    a { color: #70c5ff; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    footer { text-align: center; padding: 25px; color: #aab8c8; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chrispus Mwenda | Cybersecurity Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1220;
+            color: #f1f5f9;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #14243b;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            color: #b8c7d9;
+            margin: 5px 0;
+        }
+
+        nav {
+            background: #101c2e;
+            padding: 16px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #70c5ff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 14px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 45px auto;
+            padding: 0 22px;
+        }
+
+        section {
+            margin-bottom: 45px;
+        }
+
+        h2 {
+            color: #70c5ff;
+            margin-bottom: 15px;
+            font-size: 23px;
+        }
+
+        .content {
+            background: #17263b;
+            border: 1px solid #30445e;
+            border-radius: 12px;
+            padding: 25px;
+        }
+
+        .interests {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .interests span {
+            background: #223954;
+            padding: 9px 15px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        a {
+            color: #70c5ff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #101c2e;
+            color: #aab8c8;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 29px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <header>
-    <h1>Chrispus Mwenda</h1>
-    <p>Cybersecurity Student | Digital Forensics | Network Security</p>
-    <p>Practical Projects, Technical Skills and Learning Journey</p>
-  </header>
 
-  <main>
-    <h2>About Me</h2>
-    <p>
-      I am a cybersecurity student at The Kiambu National Polytechnic,
-      developing practical skills in digital forensics, network security,
-      incident response and security analysis.
-    </p>
+    <header>
+        <h1>Chrispus Mwenda</h1>
 
-    <h2>Cybersecurity Projects</h2>
+        <p>Cybersecurity Student | Aspiring Digital Forensics Professional</p>
 
-    <div class="card">
-      <h3>01. Digital Forensics Investigation — DF-001</h3>
-      <p>
-        A simulated digital forensic investigation using Autopsy.
-        Examined sample evidence files, reviewed metadata, generated
-        SHA-256 hashes and documented the findings.
-      </p>
-      <p><a href="DF-001_Digital_Forensics_Investigation_Report.pdf">
-        View Investigation Report (PDF) →
-      </a></p>
-    </div>
+        <p>Exploring Technology, Security and Digital Investigations</p>
+    </header>
 
-    <div class="card">
-      <h3>02. Python-Based Phishing Email Detection</h3>
-      <p>Project documentation and results will be added after completion.</p>
-    </div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#interests">Technical Interests</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-    <div class="card">
-      <h3>03. Cybersecurity Incident Response Playbook</h3>
-      <p>Project documentation and results will be added after completion.</p>
-    </div>
+    <main>
 
-    <h2>Technical Interests</h2>
-    <p>
-      Digital Forensics | Linux | Network Security |
-      Incident Response | Cybersecurity Awareness
-    </p>
+        <section id="about">
+            <h2>About Me</h2>
 
-    <h2>Contact</h2>
-    <p>Email: Add your professional email address here.</p>
-  </main>
+            <div class="content">
+                <p>
+                    I am a cybersecurity student at The Kiambu National
+                    Polytechnic, developing practical knowledge and
+                    technical skills in cybersecurity.
+                </p>
 
-  <footer>
-    © 2026 Chrispus Mwenda | Cybersecurity Portfolio
-  </footer>
+                <p>
+                    I am particularly interested in digital forensics,
+                    network security, incident response and understanding
+                    how technology can be used to identify, investigate
+                    and prevent cyber threats.
+                </p>
+
+                <p>
+                    My goal is to continuously develop my technical
+                    abilities through practical projects, research
+                    and professional experience.
+                </p>
+            </div>
+        </section>
+
+        <section id="interests">
+            <h2>Technical Interests</h2>
+
+            <div class="content interests">
+                <span>Digital Forensics</span>
+                <span>Network Security</span>
+                <span>Incident Response</span>
+                <span>Linux Administration</span>
+                <span>Cybersecurity Analysis</span>
+                <span>Information Security</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Cybersecurity Projects</h2>
+
+            <div class="content">
+                <p>
+                    Practical cybersecurity projects and technical
+                    documentation will be published here as they
+                    are completed.
+                </p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <div class="content">
+                <p>
+                    Email:
+                    <a href="mailto:chrismwenda741@gmail.com">
+                        chrismwenda741@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    GitHub:
+                    <a href="https://github.com/chrismwenda-ctrl"
+                       target="_blank">
+                        View GitHub Profile
+                    </a>
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 Chrispus Mwenda. All Rights Reserved.
+    </footer>
+
 </body>
 </html>
